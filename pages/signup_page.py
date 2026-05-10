@@ -1,9 +1,7 @@
 from __future__ import annotations
-
 from selenium.webdriver.common.by import By
-
 from config.settings import settings
-from core.base_page import BasePage
+from env.base_page import BasePage
 
 
 class SignupPage(BasePage):
